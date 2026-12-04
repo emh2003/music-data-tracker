@@ -31,3 +31,5 @@ run_time,date,source,ok,count,error
 2026-12-02T11:52:59Z,2026-12-02,lastfm,False,0,lastfm returned no artists
 2026-12-03T15:57:39Z,2026-12-03,deezer,True,15,
 2026-12-03T15:57:39Z,2026-12-03,lastfm,False,0,lastfm returned no artists
+2026-12-04T21:31:28Z,2026-12-04,deezer,True,15,
+2026-12-04T21:31:28Z,2026-12-04,lastfm,False,0,lastfm returned no artists
